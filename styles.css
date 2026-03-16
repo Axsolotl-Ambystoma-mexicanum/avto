@@ -1,0 +1,71 @@
+@import url(./style/reset.css);
+@import url(./style/header.css);
+@import url(./style/slider.css);
+@import url(./style/section-info.css);
+@import url(./style/footer.css);
+@import url(./style/catalog.css);
+@import url(./style/car-model.css);
+@import url(./style/buyer-info.css);
+@import url(./style/location-map.css);
+@import url(./style/warranty-condition.css);
+
+
+@font-face {
+  font-family: "Roboto";
+  src: url('fonts/Roboto-Bold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('fonts/Roboto-Light.woff2') format('woff2');
+}
+
+body {
+  font-family: 'Roboto';
+  font-weight: light;
+}
+
+
+:root {
+  --gray-color: #706F7F;
+  --orange-color: #ffa500;
+}
+
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  column-gap: 70px;
+  padding-top: 20px;
+}
+
+p {
+  margin: 0;
+}
+
+.section {
+    padding-inline: 5%;
+}
+
+
+/*Прибить футер к низу при малом контенте*/
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.main-content {
+  flex: 1 0 auto;
+}
+
+.footer {
+  flex: 0 0 auto;
+}
+

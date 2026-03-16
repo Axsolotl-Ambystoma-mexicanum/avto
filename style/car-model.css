@@ -1,0 +1,93 @@
+.section-model {
+    background: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.4)), url(https://veratis.ru/upload/iblock/4dc/3ut3vloe7fx5qy1b6c5hybwuc259bgz0.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    overflow: hidden;
+    background-size: cover;
+    padding-bottom: 40px;
+}
+
+.model-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.model-name {
+    font-size: 50px;
+    font-weight: 800;
+}
+
+.model-price {
+    font-size: 40px;
+    font-weight: 300;
+}
+
+.specifications {
+    margin-top: 20px;
+    width: 600px;
+    padding: 40px;
+    background-color: var(--gray-color);
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.specification-item {
+    padding: 10px;
+    font-size: 25px;
+}
+
+.specification-item:first-child{
+    border-bottom: 1px solid white;
+}
+
+.specification-item:nth-child(2){
+    border-bottom: 1px solid white;
+}
+
+.specification-item:nth-child(odd){
+    text-align: end;
+    border-right: 1px solid white;
+}
+
+.swap-color {
+    display: flex;
+    justify-content: space-between;
+}
+
+.swap-color-item{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    position: relative;
+}
+
+.color-boll {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background-color: red;
+    border-radius: 50%;
+    opacity: 1;
+}
+
+.activ-item{
+    border: 1px solid var(--orange-color);
+    width: 60px;
+    aspect-ratio: 1;
+    border-radius: 100%;
+}
+
+.swap-color-item > p{
+    width: 200px;
+    text-align: center;
+    display: none;
+    color: black;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%);
+}

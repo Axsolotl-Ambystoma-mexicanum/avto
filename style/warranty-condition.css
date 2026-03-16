@@ -1,0 +1,49 @@
+.condition-wrapper {
+    height: 100vh;
+    background-image: url(https://changanauto.ru/storage/main_images/02-dsktp-changan-vygoda-569c88a7-d3ac-4497-9226-d5b4da9a7a79.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+.condition-title {
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    width: 500px;
+    color: white;
+}
+
+.condition-list {
+    padding-block: 30px;
+}
+
+.condition-item > p {
+    padding: 15px;
+    background-color: var(--gray-color);
+    color: white;
+}
+
+.condition-info-item {
+    padding-left: 15px;
+    padding-top: 10px;
+}
+
+.overflow-hidden {
+    overflow: hidden;
+}
+
+.visuall-1 {
+    max-height: 1px;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+}
+
+.visuall-100 {
+    max-height: 500px; /* Достаточно большое значение */
+    opacity: 1;
+    transition: max-height 0.3s ease-in, opacity 0.3s ease-in;
+}
+

@@ -1,0 +1,53 @@
+.heading-catalog{
+    font-size: 40px;
+    font-weight: 400;
+    margin-top: 50px;
+}
+
+.catalog-wrapper {
+    margin-block: 40px;
+}
+
+.catalog-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.catalog-item {
+    text-align: center;
+}
+
+.card-info {
+    padding: 20px 20px 30px;
+}
+
+.card-name {
+    display: block;
+    font-size: 28px;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+.card-price {
+    display: block;
+    font-size: 18px;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.card-link {
+    padding: 10px 20px;
+    margin: auto;
+    border: 1px solid var(--orange-color);
+    border-radius: 100px;
+    color: var(--orange-color);
+    font-size: 18px;
+    font-weight: 300;
+}
+
+.card-link:hover {
+    background-color: var(--orange-color);
+    color: white;
+    transition-duration: 0.2s;
+}

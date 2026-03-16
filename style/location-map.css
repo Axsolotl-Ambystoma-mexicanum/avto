@@ -1,0 +1,19 @@
+.map-wrapper {
+    margin-top: 30px;
+}
+
+.map-title {
+    margin-top: 30px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.map-info > p {
+  margin-block: 10px;
+}
+
+.map-info > p:first-child {
+    padding-block: 20px;
+    font-weight: bold;
+    font-size: 20px;
+}

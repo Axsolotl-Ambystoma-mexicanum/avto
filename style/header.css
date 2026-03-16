@@ -1,0 +1,43 @@
+.header {
+  background-color: var(--gray-color);
+  padding-inline: 30px;
+  width: 100%;
+  position: sticky;
+  z-index: 10;
+  top: 0;
+  box-shadow: 1px 4px 5px black;
+  font-weight: bold;
+}
+
+.header-list {
+  display: flex;
+  column-gap: 30px;
+  justify-content: center;
+}
+
+.header-list-link {
+  height: 40px;
+  text-align: center;
+}
+
+.header-list-link {
+  position: relative;
+}
+
+.header-list-link:after {
+  content: " ";
+  position: absolute;
+  bottom: 0px;
+  height: 2px;
+  width: 0%;
+  background-color: black;
+}
+
+.header-list-link:hover:after {
+  width: 100%;
+  background-color: var(--orange-color);
+}
+
+.header-list-link:hover {
+  color: var(--orange-color);
+}

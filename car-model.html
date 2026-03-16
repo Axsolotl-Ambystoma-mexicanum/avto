@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, width=device-width,
+                   user-scalable=no,
+                   maximum-scale=1.0,
+                   mimnimum-scale=1.0">
+    <script src="html-component.js" defer></script>
+    <link rel="stylesheet" href="./styles.css">
+    <title>avto</title>
+</head>
+<body class="page">
+    <site-header></site-header>
+    <main class="main-content">
+        <section class="section section-model">
+            <div class="model-wrapper">
+                <div class="model-item">
+                    <div class="item-info">
+                        <span class="model-name"><p>CS35 MAX</p></span>
+                        <span class="model-price"><p>от 2 599 900 ₽</p></span>
+                    </div>
+                    <div class="specifications">
+                        <div class="specification-item">
+                            <p>1.5</p>
+                            <span class="specification-info">двигатель</span>
+                        </div>
+                        <div class="specification-item">
+                            <p>7DTC</p>
+                            <span class="specification-info">КПП</span>
+                        </div>
+                        <div class="specification-item">
+                            <p>280</p>
+                            <span class="specification-info">Н/М</span>
+                        </div>
+                        <div class="specification-item">
+                            <p>147</p>
+                            <span class="specification-info">Л.с</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="model-image">
+                   <div class="model-slider" id="slider-model-color">
+                        <img class="slide-image" src="https://changanauto.ru/storage/model/colors/cs35max/w.webp" alt="">
+                        <img class="slide-image" src="https://changanauto.ru/storage/model/colors/cs35max/g.webp" alt="">
+                        <img class="slide-image" src="https://changanauto.ru/storage/model/colors/cs35max/b.webp" alt="">
+                    </div>
+                    <div class="swap-color" id="swapColor">
+                        <div class="swap-color-item"><p class="color-name">Перламутрово белый</p><div class="color-boll" style="background-color:  #F8F6F0;"></div></div>
+                        <div class="swap-color-item"><p class="color-name">Темно серый</p><div class="color-boll" style="background-color:  #49423d;"></div></div>
+                        <div class="swap-color-item"><p class="color-name">Глубокий черный</p><div class="color-boll" style="background-color:  #0E0E10;"></div></div>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+    </main>
+    <site-footer></site-footer>
+    <script>
+        const slider = document.querySelector('#slider-model-color')
+        const sliderItems = Array.from(slider.children)
+        const swapColor = document.querySelector('#swapColor')
+        const swapColorItem = Array.from(swapColor.children)
+        const nameColor = document.querySelectorAll('.color-name')
+        const nameColorItem = Array.from(nameColor)
+        console.log(nameColorItem[0])
+        sliderItems.forEach(function (slide, index){
+            if (index !== 0) {
+                slide.classList.add('visually-hidden')
+            }
+            slide.dataset.index = index
+            sliderItems[0].setAttribute('data-active', '')
+        })
+
+        swapColorItem.forEach(function (item, index){
+            swapColorItem[0].classList.add('activ-item')
+            nameColorItem[0].style.display = 'block'
+            item.addEventListener('click', function () {
+              const currentSlide = (slider.querySelector('[data-active]'))
+              const currentSlideIndex = +currentSlide.dataset.index
+              currentSlide.classList.add('visually-hidden')
+              currentSlide.removeAttribute('data-active')
+              const nextSlide = slider.querySelector(`[data-index="${index}"]`)
+              nextSlide.classList.remove('visually-hidden')
+              nextSlide.setAttribute('data-active', '')
+              swapColorItem.forEach(dot => dot.classList.remove('activ-item'));
+              swapColorItem[index].classList.add('activ-item')
+              nameColorItem.forEach(dot => dot.style.display = 'none');
+              nameColorItem[index].style.display = 'block'
+            })
+        })
+    </script>
+</body>
+</html>

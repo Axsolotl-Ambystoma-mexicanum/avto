@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, width=device-width,
+                   user-scalable=no,
+                   maximum-scale=1.0,
+                   mimnimum-scale=1.0">
+    <script src="html-component.js" defer></script>
+    <link rel="stylesheet" href="./styles.css">
+    <title>avto</title>
+</head>
+<body class="page">
+    <site-header></site-header>
+    <main class="main-content">
+        <section class="condition-wrapper">
+            <div class="condition-title">
+                <h1>Условия гарантии</h1>
+                <p>Гарантийный период (по сроку или пробегу, что наступит ранее) начинается с даты передачи автомобиля конечному клиенту. Несоблюдение регламента технического обслуживания может служить отказом в гарантийном ремонте.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="condition-list">
+                <div class="condition-item">
+                    <p>3 месяца и 5 000 км</p>
+                    <div class="condition-info">
+                        <ul class="condition-info-list">
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="condition-item">
+                    <p>3 месяца и 5 000 км</p>
+                    <div class="condition-info">
+                        <ul class="condition-info-list">
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="condition-item">
+                    <p>3 месяца и 5 000 км</p>
+                    <div class="condition-info">
+                        <ul class="condition-info-list">
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                            <li class="condition-info-item">Воздушный фильтр</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <site-footer></site-footer>
+    <script>
+        const list = document.querySelectorAll('.condition-item')
+        const info = document.querySelectorAll('.condition-info')
+        const infoArray = Array.from(info)
+        const listArray = Array.from(list)
+        console.log(infoArray)
+
+        let currenInfoID = 0
+
+
+
+        infoArray.forEach(function(item, i){
+            item.classList.add('overflow-hidden')
+            item.classList.add('visuall-1')
+            item.dataset.index = i
+        })
+
+        listArray.forEach(function(item, i){
+            
+            item.addEventListener('click', function(){
+               const remove = document.querySelector(`[data-index="${i}"]`)
+                if (remove.classList.contains('visuall-1')){
+                    remove.classList.replace('visuall-1', 'visuall-100')
+                } else {
+                    remove.classList.replace('visuall-100', 'visuall-1')
+                }
+              
+               
+        })
+    })       
+    </script>
+</body>
+</html>

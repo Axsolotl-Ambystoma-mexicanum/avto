@@ -1,0 +1,30 @@
+.section-info {
+    padding-block: 50px;
+    padding-inline: 40px;
+    display: flex;
+    column-gap: 50px;
+    justify-content: center;
+}
+
+.info-text-wrapper {
+    max-width: 800px;
+}
+
+.wrapper-new {
+    display: flex;
+    margin-top: 70px;
+    column-gap: 40px;
+}
+
+.info-image {
+    border-radius: 30px;
+}
+
+.new {
+    max-width: 400px;
+}
+
+.new-text {
+    display: block;
+    margin-top: 20px;
+}
